@@ -8,6 +8,7 @@ from course_methods import ROOT
 from report_layout import Report, WIDTH, fonts, source_listings
 
 TITLE = "Topic 43. Pedestrian safety at urban intersections"
+REPOSITORY_URL = "https://github.com/tejassinghbhati/dmv-pedestrian-safety"
 PDF = ROOT / "Topic_43_Pedestrian_Safety.pdf"
 OUTPUT = ROOT / "outputs" / "road_safety"
 
@@ -200,21 +201,6 @@ def contents(r, m):
            f"{abs(m['contrast']):.2f} crashes per 100,000 pedestrian crossings at rollout sites "
            f"relative to comparison sites (95% bootstrap interval for the signed contrast "
            f"{m['ci'][0]:.2f} to {m['ci'][1]:.2f}). The estimate gives each intersection equal weight.")
-    r.heading("Sources and project files")
-    r.para("Dr. Mukesh Mann’s Experiments for Data Analytics and Visualization, Section 13, "
-           "printed pages 43–52, gives the assignment requirements. Topic 43 appears on "
-           "printed page 52. The cover uses the official IIIT Sonepat emblem. The data were "
-           "generated for this assignment using roll number 12413036 as the random seed.")
-    r.table(["Repository path", "Contents"], [
-        ["road_safety.py", "Traffic simulation and safety analysis"],
-        ["data/road_safety/", "Monthly counts and intersection register"],
-        ["outputs/road_safety/", "Reconciled records, tables, figures and console output"],
-        ["data/README.md", "Variable definitions, units and missing values"],
-        ["src/course_methods.py and src/figures.py", "Analytical methods and plotting code"],
-        ["src/build_report.py", "Rebuilds this report from the saved outputs"],
-    ], [224, WIDTH-224])
-    url = "https://github.com/tejassinghbhati/dmv-pedestrian-safety"
-    r.paragraph(url, "Sans", 9.2, 13, 10, href=url)
 
 
 def console_output(r):
@@ -225,9 +211,8 @@ def console_output(r):
         lines.extend(textwrap.wrap(line, width=91, subsequent_indent="  ",
                                    break_on_hyphens=False) or [""])
     r.code(lines, size=8.4, leading=12)
-    r.heading("Reproducing this run")
-    r.code(["python -m pip install -r requirements.txt", "python road_safety.py",
-            "python src/build_report.py"], size=9, leading=14)
+    r.heading("Running the analysis")
+    r.code(["python -m pip install -r requirements.txt", "python road_safety.py"], size=9, leading=14)
 
 
 def main():
@@ -240,7 +225,8 @@ def main():
     source_listings(report, [ROOT / "road_safety.py", ROOT / "src/course_methods.py",
                              ROOT / "src/figures.py"])
     contents(report, metrics)
-    report.write(PDF, TITLE, "Data Mining and Visualization | Section 13 | Topic 43 | IIIT Sonepat")
+    report.write(PDF, TITLE, "Data Mining and Visualization | Section 13 | Topic 43 | IIIT Sonepat",
+                 repository_url=REPOSITORY_URL)
     print(PDF)
 
 

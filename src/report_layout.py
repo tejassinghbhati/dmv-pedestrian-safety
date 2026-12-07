@@ -47,13 +47,10 @@ class Report:
         if show_title:
             self.paragraph(title, "SerifBold", 17, 22, 14, align=TA_CENTER)
 
-    def paragraph(self, text, font, size, leading, gap, *, align=TA_LEFT, color=INK, href=None):
+    def paragraph(self, text, font, size, leading, gap, *, align=TA_LEFT, color=INK):
         style = ParagraphStyle("text", fontName=font, fontSize=size, leading=leading,
                                textColor=HexColor(color), alignment=align)
-        content = escape(text)
-        if href:
-            content = f'<link href="{escape(href)}">{content}</link>'
-        self.blocks.append((Paragraph(content, style), gap))
+        self.blocks.append((Paragraph(escape(text), style), gap))
 
     def para(self, text, size=10.6):
         self.paragraph(text, "Sans", size, size*1.40, 7)
@@ -100,7 +97,7 @@ class Report:
                                textColor=HexColor(INK))
         self.blocks.append((Preformatted("\n".join(lines), style), 12))
 
-    def cover(self, c):
+    def cover(self, c, repository_url):
         def label(text, x, y, font, size, align="center"):
             c.setFillColor(HexColor(INK))
             c.setFont(font, size)
@@ -125,15 +122,26 @@ class Report:
                                   "Department of Information Technology"]):
             label(text, faculty_x, H-501-i*18, "Serif", 11.7, "right")
 
-    def write(self, path, title, subject):
+        label("GitHub repository", center, H-616, "SerifBold", 11)
+        link_y = H-637
+        link_size = 10.5
+        half_width = pdfmetrics.stringWidth(repository_url, "Serif", link_size) / 2
+        label(repository_url, center, link_y, "Serif", link_size)
+        c.setStrokeColor(HexColor(SECONDARY))
+        c.setLineWidth(0.45)
+        c.line(center-half_width, link_y-2, center+half_width, link_y-2)
+        c.linkURL(repository_url, (center-half_width, link_y-4,
+                                   center+half_width, link_y+link_size), thickness=0)
+
+    def write(self, path, title, subject, *, repository_url):
         c = Canvas(str(path), pagesize=A4, pageCompression=1)
-        c.setCreator("src/build_report.py")
+        c.setCreator("")
         c.setTitle(title)
         c.setAuthor(STUDENT)
         c.setSubject(subject)
         c.bookmarkPage("page-1")
         c.addOutlineEntry("Cover", "page-1")
-        self.cover(c)
+        self.cover(c, repository_url)
         c.showPage()
         for number, (title, blocks) in enumerate(self.pages, 2):
             key = f"page-{number}"
