@@ -1,0 +1,13 @@
+method,variable,masked_cells,MAE
+mean,speed_kmh,128,4.1277025
+mean,heavy_share,107,0.097215187
+mean,crossings,131,11861.446
+median,speed_kmh,128,4.1201755
+median,heavy_share,107,0.097170893
+median,crossings,131,11768.069
+kNN,speed_kmh,128,4.0230154
+kNN,heavy_share,107,0.10410751
+kNN,crossings,131,11712.852
+regression,speed_kmh,128,4.1065439
+regression,heavy_share,107,0.096885354
+regression,crossings,131,11859.579

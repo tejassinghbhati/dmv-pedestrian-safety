@@ -1,0 +1,722 @@
+[
+  {
+    "asset": {
+      "id": "J001",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J002",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J003",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J004",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J005",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J006",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J007",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J008",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J009",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J010",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J011",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J012",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J013",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J014",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J015",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J016",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J017",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J018",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J019",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J020",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J021",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J022",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J023",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J024",
+      "zone": "Central"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J025",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J026",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J027",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J028",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J029",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J030",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J031",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J032",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J033",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J034",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J035",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J036",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J037",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J038",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J039",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J040",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J041",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J042",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J043",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J044",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J045",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J046",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J047",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J048",
+      "zone": "East"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J049",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J050",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J051",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J052",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J053",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J054",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Comparison",
+      "start": null
+    }
+  },
+  {
+    "asset": {
+      "id": "J055",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J056",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J057",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J058",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J059",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J060",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Red-light",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J061",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J062",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J063",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J064",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J065",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J066",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Speed",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J067",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J068",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J069",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J070",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J071",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  },
+  {
+    "asset": {
+      "id": "J072",
+      "zone": "West"
+    },
+    "plan": {
+      "arm": "Alcohol",
+      "start": "2025-01"
+    }
+  }
+]

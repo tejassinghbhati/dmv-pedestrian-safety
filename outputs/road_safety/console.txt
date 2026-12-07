@@ -1,0 +1,38 @@
+Raw rows 1736, exact duplicates removed 8
+Canonical rows 1728, unmatched keys 0
+Zone conflicts resolved from register 15
+speed_kmh | raw missing 65, invalid 7
+heavy_share | raw missing 65, invalid 0
+sites = 72
+months = 24
+crossings = 98590223
+crashes = 11899
+serious = 3120
+fatal = 818
+contrast = -1.7895591353946791
+ci = [-2.6608823145450757, -0.8876043318159939]
+anova_f = 4.048720349696653
+anova_p = 0.010419349646377937
+corr = 0.15189523560490575
+corr_p = 0.202761946335932
+low_uptime = 171
+active_months = 648
+long_review = 240
+model.train = 1296
+model.test = 432
+model.train_groups = 54
+model.test_groups = 18
+model.mae = 4.591935397289167
+model.baseline = 4.6929645760007626
+model.r2 = -0.011805381167760087
+model.variance = [0.41367761861368574, 0.30811951349698236]
+model.thresholds = [45.34989929199219, 47.94520950317383, 48.962453842163086]
+model.sample = 324
+model.zflag = 0
+model.iqrflag = 2
+model.duplicate_r = 0.9999999999999948
+model.chi = 1296.0
+model.chi_p = 1.0858079214998006e-280
+model.chi_df = 3
+model.feature = speed_kmh
+model.target = crash_rate
